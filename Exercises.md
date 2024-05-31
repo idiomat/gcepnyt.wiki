@@ -39,7 +39,7 @@ Now let's generate and compare a pprof visualization of this concurrent program 
 
 > e1-synchronized-pprof/main.go
 
-![Concurrent port scan goroutine profile](https://github.com/idiomat/gcepnyt/images/e1-synchronized-goroutine-profile-sample.png)
+![Concurrent port scan goroutine profile](https://github.com/idiomat/gcepnyt/wiki/images/e1-synchronized-goroutine-profile-sample.png)
 
 Observations:
 1. On the right we have the goroutine that performs the profiling.
