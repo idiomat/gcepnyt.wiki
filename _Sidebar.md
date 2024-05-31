@@ -13,7 +13,7 @@
 [home]:https://github.com/idiomat/gcepnyt/wiki/Home
 [intro]:https://github.com/idiomat/gcepnyt/wiki/Intro
 [goroutines]:https://github.com/idiomat/gcepnyt/wiki/Goroutines
-[unbounded]:https://github.com/idiomat/gcepnyt/wiki/Unbounded
+[unbounded]:https://github.com/idiomat/gcepnyt/wiki/UnboundedConcurrency
 [channels]:https://github.com/idiomat/gcepnyt/wiki/Channels
 [worker-pools]:https://github.com/idiomat/gcepnyt/wiki/WorkerPools
 [semaphores]:https://github.com/idiomat/gcepnyt/wiki/Semaphores
