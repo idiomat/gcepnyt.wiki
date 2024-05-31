@@ -18,6 +18,6 @@
 [worker-pools]:https://github.com/idiomat/gcepnyt/wiki/WorkerPools
 [semaphores]:https://github.com/idiomat/gcepnyt/wiki/Semaphores
 [pipelines]:https://github.com/idiomat/gcepnyt/wiki/Pipelines
-[fan-out-fan-in]:https://github.com/idiomat/gcepnyt/wiki/Fan-Out-Fan-In
+[fan-out-fan-in]:https://github.com/idiomat/gcepnyt/wiki/FanOutFanIn
 [exercises]:https://github.com/idiomat/gcepnyt/wiki/Exercises
 [wrap-up]:https://github.com/idiomat/gcepnyt/wiki/Wrap-Up
