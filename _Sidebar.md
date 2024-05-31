@@ -13,11 +13,11 @@
 [home]:https://github.com/idiomat/gcepnyt/wiki/Home
 [intro]:https://github.com/idiomat/gcepnyt/wiki/Intro
 [goroutines]:https://github.com/idiomat/gcepnyt/wiki/Goroutines
-[unbounded]:https://github.com/idiomat/gcepnyt/wiki/UnboundedConcurrency
+[unbounded]:https://github.com/idiomat/gcepnyt/wiki/Unbounded-Concurrency
 [channels]:https://github.com/idiomat/gcepnyt/wiki/Channels
-[worker-pools]:https://github.com/idiomat/gcepnyt/wiki/WorkerPools
+[worker-pools]:https://github.com/idiomat/gcepnyt/wiki/Worker-Pools
 [semaphores]:https://github.com/idiomat/gcepnyt/wiki/Semaphores
 [pipelines]:https://github.com/idiomat/gcepnyt/wiki/Pipelines
-[fan-out-fan-in]:https://github.com/idiomat/gcepnyt/wiki/FanOutFanIn
+[fan-out-fan-in]:https://github.com/idiomat/gcepnyt/wiki/Fan-Out-Fan-In
 [exercises]:https://github.com/idiomat/gcepnyt/wiki/Exercises
-[wrap-up]:https://github.com/idiomat/gcepnyt/wiki/WrapUp
+[wrap-up]:https://github.com/idiomat/gcepnyt/wiki/Wrap-Up
