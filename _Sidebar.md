@@ -20,4 +20,4 @@
 [pipelines]:https://github.com/idiomat/gcepnyt/wiki/Pipelines
 [fan-out-fan-in]:https://github.com/idiomat/gcepnyt/wiki/FanOutFanIn
 [exercises]:https://github.com/idiomat/gcepnyt/wiki/Exercises
-[wrap-up]:https://github.com/idiomat/gcepnyt/wiki/Wrap-Up
+[wrap-up]:https://github.com/idiomat/gcepnyt/wiki/WrapUp
