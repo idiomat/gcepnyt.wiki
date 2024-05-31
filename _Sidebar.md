@@ -13,9 +13,9 @@
 [home]:https://github.com/idiomat/gcepnyt/wiki/Home
 [intro]:https://github.com/idiomat/gcepnyt/wiki/Intro
 [goroutines]:https://github.com/idiomat/gcepnyt/wiki/Goroutines
-[unbounded]:https://github.com/idiomat/gcepnyt/wiki/Unbounded-Concurrency
+[unbounded]:https://github.com/idiomat/gcepnyt/wiki/Unbounded
 [channels]:https://github.com/idiomat/gcepnyt/wiki/Channels
-[worker-pools]:https://github.com/idiomat/gcepnyt/wiki/Worker-Pools
+[worker-pools]:https://github.com/idiomat/gcepnyt/wiki/WorkerPools
 [semaphores]:https://github.com/idiomat/gcepnyt/wiki/Semaphores
 [pipelines]:https://github.com/idiomat/gcepnyt/wiki/Pipelines
 [fan-out-fan-in]:https://github.com/idiomat/gcepnyt/wiki/Fan-Out-Fan-In
