@@ -1,6 +1,6 @@
 ## Let's build a Port Scanner!
 
-![Port Scanning according to DALL-E](./images/port-scanning-by-chatgpt.png)
+![Port Scanning according to DALL-E](https://github.com/idiomat/gcepnyt/images/port-scanning-by-chatgpt.png)
 
 During this training we'll build an incrementally sophisticated program to scan for open ports on our **local computer**. Our port scanner will leverage the standard library's `net` package's `Dial` function to attempt a connection over a given port number.
 
@@ -12,7 +12,7 @@ According to DALL-E, the above image is an example of port scanning. 🤷🏾‍
 
 Port scanning actually looks more like this:
 
-![](./images/port-scan.png)
+![](https://github.com/idiomat/gcepnyt/images/port-scan.png)
 
 Port scanning is a technique to examine a server or host for open ports. A port scanner sends a series of messages to different ports on a target device and analyzes the responses. Ports are endpoints in an operating system where network connections start and end. There are 65,535 ports in total, and each port can be open (accepting connections), closed (not accepting connections), or filtered (blocked by a firewall).
 
@@ -111,7 +111,7 @@ $ go tool pprof -http=:6060 e0.goroutine.prof
 
 When the browser launches, you should see a graph similar to the following:
 
-![Sequential port scan goroutine profile](./images/e0-sequential-goroutine-profile-sample.png)
+![Sequential port scan goroutine profile](https://github.com/idiomat/gcepnyt/images/e0-sequential-goroutine-profile-sample.png)
 
 ### Understanding the Diagram
 - Boxes: Each box represents a function in the call stack. The percentage indicates the proportion of samples that were in that function during the profiling period.

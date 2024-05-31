@@ -7,7 +7,7 @@
 5. Efficient communication through channels for safe data exchange without explicit locks.
 6. Require synchronization.
 
-![Goroutines illustrated](./images/goroutines.png)
+![Goroutines illustrated](https://github.com/idiomat/gcepnyt/images/goroutines.png)
 
 > Concurrency is about dealing with lots of things at once (e.g., multiple tasks making progress). Parallelism is about doing lots of things at once (e.g., multiple tasks running simultaneously on different CPU cores).
 
