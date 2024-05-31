@@ -1,8 +1,11 @@
 :exclamation: This training material was designed for a guided walkthrough by the instructor and is best consumed along with the video recording of the training.
 
-## About this training
+## What you'll learn
 
-...
+- Using Go's concurrency primitives
+- Understand communication across multiple thread of execution
+- Synchronizing access to shared resources
+- Concurrency patterns
 
 ## Prerequisites
 
@@ -11,16 +14,14 @@
 - Programming experience in another language 
 - Familiarity working in a terminal
 
-## Recommended follow-up:
+## Recommended pre-work and follow-up
 
 - Read [Effective Go](https://golang.org/doc/effective_go.html) (article)
 - Read [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments) (GitHub doc)
 - Read [Common Mistakes](https://github.com/golang/go/wiki/CommonMistakes) (GitHub doc)
-- Read [Package Testing](https://golang.org/pkg/testing/) (article)
-- Read [Table-Driven Tests](https://github.com/golang/go/wiki/TableDrivenTests) (article)
-- Read [Testable Examples in Go](https://blog.golang.org/examples) (article)
-- Read [Using Subtests and Sub-benchmarks](https://blog.golang.org/subtests) (article)
 
 ## About the Instructor
 
-Guiding you through this journey will be [Johnny Boursiquot](https://jboursiquot.com), veteran Go trainer and active member of the Go community. He runs the Baltimore Metro Area Go User Group, leads the Baltimore Chapter of the GoBridge organization, speaks regularly at conferences and meetups, and chairs GopherCon. He loves to teach and welcome new members into the community. Reach him on Twitter [@jboursiquot](https://twitter.com/jboursiquot).
+[Johnny Boursiquot](https://jboursiquot.com) is a multi-disciplined software engineer with a love for teaching and community-building. He is the founder and organizer of the Baltimore Go User Group and has served as an organizer of both the Boston Ruby User Group and the Boston Go User Group. He stays busy as a speaker, trainer, podcast host, conference program chair, and advocate within the Go community. His live and recorded trainings are available on various platforms, including O'Reilly, LinkedIn Learning, and Packt.
+
+Reach him on Twitter [@jboursiquot](https://twitter.com/jboursiquot).
